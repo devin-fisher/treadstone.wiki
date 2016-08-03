@@ -10,3 +10,4 @@ Is an XML file that has been gzip compressed.
 
 Schedule Info:
 http://api.lolesports.com/api/v1/scheduleItems?leagueId=5
+http://api.lolesports.com/api/v1/leagues?slug=na-lcs
