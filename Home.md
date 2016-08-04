@@ -9,5 +9,6 @@ Premiere Project File:
 Is an XML file that has been gzip compressed.
 
 Schedule Info:
-http://api.lolesports.com/api/v1/scheduleItems?leagueId=5
+http://api.lolesports.com/api/v1/scheduleItems?leagueId=2
 http://api.lolesports.com/api/v1/leagues?slug=na-lcs
+http://api.lolesports.com/api/v2/highlanderMatchDetails?tournamentId=472c44a9-49d3-4de4-912c-aa4151fd1b3b&matchId=62b5a0f1-b49d-46d4-9db0-ca0c7455db99
