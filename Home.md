@@ -31,3 +31,4 @@ youtube-dl -f bestvideo[ext=mp4]+bestaudio[ext=m4a]/bestvideo+bestaudio --merge-
 
 Requires ffmpeg to merge output - https://github.com/adaptlearning/adapt_authoring/wiki/Installing-FFmpeg
 
+Possible youtube upload software https://github.com/tokland/youtube-upload
