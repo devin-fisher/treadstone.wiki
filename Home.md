@@ -24,3 +24,10 @@ Getting match Info Link:
     }
     return null
 }```
+
+Notes on Youtube-dl
+
+youtube-dl -f bestvideo[ext=mp4]+bestaudio[ext=m4a]/bestvideo+bestaudio --merge-output-format mp4 -o G1_full_game_video.mp4 "youtube_link"
+
+Requires ffmpeg to merge output - https://github.com/adaptlearning/adapt_authoring/wiki/Installing-FFmpeg
+
