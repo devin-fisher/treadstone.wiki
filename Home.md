@@ -32,3 +32,5 @@ youtube-dl -f bestvideo[ext=mp4]+bestaudio[ext=m4a]/bestvideo+bestaudio --merge-
 Requires ffmpeg to merge output - https://github.com/adaptlearning/adapt_authoring/wiki/Installing-FFmpeg
 
 Possible youtube upload software https://github.com/tokland/youtube-upload
+
+youtube-upload --title="IMT vs APX" --description="IMT vs APX" --category=Gaming --client-secrets=C:\youtube_upload\youtube-upload-master\client_secrets.json E:\Youtube\Test\test_export.mp4
